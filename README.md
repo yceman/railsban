@@ -5,6 +5,12 @@ Financial, Consulting, Credit Bureau.
 📃 This README would normally document whatever steps are necessary to get the
 application up and running.
 
+
+```
+Simply Root. Keep it simple 
+
+```
+
 Rails version: 8.0.2.
 
 ```
